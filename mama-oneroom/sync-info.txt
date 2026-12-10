@@ -1,1 +1,1 @@
-mama-oneroom v1.00 oneroom 2026-12-10
+mama-oneroom v1.01 lightweight 2026-12-10
