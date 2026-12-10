@@ -1,1 +1,1 @@
-onigokko3d v5.1 voice-and-hold-fix 2026-12-10
+onigokko3d v5.2 hands-voice-intro 2026-12-10
