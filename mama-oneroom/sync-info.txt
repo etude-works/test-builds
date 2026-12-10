@@ -1,1 +1,1 @@
-mama-oneroom v1.02 quality 2026-12-11
+mama-oneroom v1.03 floor-move warmup 2026-12-11
