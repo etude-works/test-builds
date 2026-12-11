@@ -1,1 +1,1 @@
-mama-oneroom v1.04 grounding freeze voice-off whiteness 2026-12-11
+mama-oneroom v1.05 research-fixes fps quality-rewarmup model-decimate 2026-12-11
