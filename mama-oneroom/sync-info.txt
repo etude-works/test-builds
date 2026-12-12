@@ -1,1 +1,1 @@
-mama-oneroom v1.08 look-controls mother-script follow-cam 2026-12-12
+mama-oneroom v1.09 motion-patterns 2026-12-12
